@@ -1,0 +1,45 @@
+{
+  "name": "x",
+  "version": "0.1.0",
+  "description": "Use X from Codex through a local MCP server using your own account credentials.",
+  "author": {
+    "name": "Monish Khatri",
+    "email": "local@example.invalid",
+    "url": "https://github.com/monish705/x-connecter-for-ai-"
+  },
+  "homepage": "https://github.com/monish705/x-connecter-for-ai-",
+  "repository": "https://github.com/monish705/x-connecter-for-ai-",
+  "license": "MIT",
+  "keywords": [
+    "x",
+    "twitter",
+    "social",
+    "posting",
+    "direct-messages",
+    "networking",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "X",
+    "shortDescription": "Draft posts, send DMs, and research your X network",
+    "longDescription": "Connect your X account credentials and let Codex draft or publish posts, send Direct Messages, look up users, and research followers through a local MCP server. Write actions are guarded so tools should only be used after an explicit user instruction.",
+    "developerName": "Local",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://docs.x.com/",
+    "privacyPolicyURL": "https://x.com/en/privacy",
+    "termsOfServiceURL": "https://x.com/en/tos",
+    "defaultPrompt": [
+      "Draft posts or DMs for X, confirm the wording, and send only when I explicitly ask."
+    ],
+    "brandColor": "#000000",
+    "composerIcon": "./assets/x-small.svg",
+    "logo": "./assets/x.svg",
+    "screenshots": []
+  }
+}

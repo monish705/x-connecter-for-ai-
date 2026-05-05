@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "x-posting": {
+      "command": "python",
+      "args": [
+        "-u",
+        "./scripts/x_mcp_server.py"
+      ]
+    }
+  }
+}
